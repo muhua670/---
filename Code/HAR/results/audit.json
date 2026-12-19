@@ -1,0 +1,27 @@
+{
+  "raw_rows": 4845,
+  "raw_columns": 20,
+  "sha256": "dbb1d1d55c9e6b787d79d784a55de8ebd898067f0d9ecbe3858aa06d7582e457",
+  "sample": 3643,
+  "sample_start": "2005-01-04",
+  "sample_end": "2019-12-31",
+  "equal_rv5_ss": true,
+  "utc_changed": 2131,
+  "utc_changed_test": 553,
+  "raw_mean": 1.863386804831183,
+  "raw_sd": 3.0191868719822974,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "complete_features": 3622,
+  "pairs": 3621,
+  "forecasts": 3600,
+  "nonpositive": 0,
+  "first_target": "2016-04-21",
+  "last_target": "2019-12-31",
+  "table_matches": {
+    "1": 74,
+    "2": 3,
+    "3": 5
+  }
+}

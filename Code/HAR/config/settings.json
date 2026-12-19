@@ -1,0 +1,9 @@
+{
+  "symbol": "SSEC", "start": "2005-01-04", "end": "2019-12-31",
+  "file": "SSEC_OxfordMan_all.csv",
+  "sha256": "dbb1d1d55c9e6b787d79d784a55de8ebd898067f0d9ecbe3858aa06d7582e457",
+  "field": "rv5", "scale": 10000, "horizon": 1,
+  "window_raw": 2743, "n_test": 900,
+  "quantile_method": "hazen", "std_ddof": 1,
+  "q_upper": 0.95, "sd_multiple": 2.0, "iqr_multiple": 1.5
+}
