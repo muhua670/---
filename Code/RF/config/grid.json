@@ -1,0 +1,10 @@
+{
+ "validation_start":"2014-04-04", "block2_start":"2015-04-15", "validation_end":"2016-04-20",
+ "history_start":"2005-01-04", "horizon":1, "scale":10000,
+ "feature_windows":[1,5,22], "main_max_features":[1,2], "bagging_max_features":3,
+ "leaf_sizes":[10,20,50], "n_estimators":128, "check_estimators":192,
+ "seed":42, "check_seed":2026, "max_depth":null, "bootstrap":true,
+ "criterion":"squared_error", "max_samples":null, "min_samples_split":2,
+ "selection":"minimize the equally weighted 500-day mean squared error at seed 42 and 128 trees among six RF candidates only",
+ "source_sha256":"dbb1d1d55c9e6b787d79d784a55de8ebd898067f0d9ecbe3858aa06d7582e457"
+}

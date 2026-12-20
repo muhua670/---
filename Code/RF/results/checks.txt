@@ -1,0 +1,5 @@
+PASS historical first day 128-tree check, m=2 and leaf=20
+PASS 18,000 forecasts, errors and all 108 aggregate rows. Primary selection: (np.int64(2), np.int64(10))
+PASS 27 fresh 128-tree models vs prefixes. Max forecast discrepancy: 1.7763568394002505e-15
+PASS independent 192-tree check at seed 2026
+PASS no target later than 2016-04-20

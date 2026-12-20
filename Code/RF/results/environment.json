@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "joblib": "1.5.3",
+  "threadpoolctl": "3.6.0",
+  "input_and_code_hash": "8f573196c7391f599d314e8c6d5f7affede2fb3a32c66265f304f23d6b24aac2",
+  "workers": 9
+}
