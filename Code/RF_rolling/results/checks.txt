@@ -1,0 +1,5 @@
+PASS 900 dates and all 3,600 HAR references. All training cutoffs precede targets.
+PASS 460,800 per-tree predictions reproduce all 3,600 RF forecasts.
+PASS all 8,100 column caps from separate quantile calculation.
+PASS 12 independent refits (first, 450th and last origins), all individual trees checked.
+PASS 24 mean losses, 21 contrasts and 84 HAC checks.

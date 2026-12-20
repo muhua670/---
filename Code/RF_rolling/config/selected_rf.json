@@ -1,0 +1,20 @@
+{
+  "estimator": "sklearn.ensemble.RandomForestRegressor",
+  "params": {
+    "n_estimators": 128,
+    "criterion": "squared_error",
+    "max_features": 2,
+    "min_samples_leaf": 10,
+    "bootstrap": true,
+    "max_depth": null,
+    "random_state": 42,
+    "min_samples_split": 2,
+    "max_samples": null,
+    "n_jobs": 1
+  },
+  "rule": "minimize the equally weighted 500-day mean squared error at seed 42 and 128 trees among six RF candidates only",
+  "validation_end": "2016-04-20",
+  "validation_MSE": 15.656590656307198,
+  "validation_MAE": 1.7656116117396008,
+  "validation_QLIKE": 0.21735705379187145
+}

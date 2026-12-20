@@ -1,0 +1,24 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "n_days": 900,
+  "rf_fits": 3600,
+  "n_tree_forecasts": 460800,
+  "workers": 9,
+  "max_abs_diff_reference_HAR": 4.884981308350689e-15,
+  "config": {
+    "n_estimators": 128,
+    "criterion": "squared_error",
+    "max_features": 2,
+    "min_samples_leaf": 10,
+    "bootstrap": true,
+    "max_depth": null,
+    "random_state": 42,
+    "min_samples_split": 2,
+    "max_samples": null,
+    "n_jobs": 1
+  }
+}

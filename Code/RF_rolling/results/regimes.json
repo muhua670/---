@@ -1,0 +1,8 @@
+{
+  "pretest_p95": 7.589680499999997,
+  "test_above_pretest_p95": 0,
+  "test_max": 7.0947,
+  "high_group_min": 1.21363,
+  "rest_max": 1.20408,
+  "high_group_n": 90
+}
